@@ -1,32 +1,77 @@
 {
   "version": "2.0",
-  "dataset_id": "on009126",
-  "source": "openneuro",
-  "source_id": "ds009126",
+  "pipeline_stage": "validated",
   "title": "LittlePrince_MEG_French_Distraction_2026",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Julie Bonnaire": {},
     "Corentin Bel": {},
     "Jean-Remi King": {},
     "Christophe Pallier": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009126.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009126",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009126",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "anat",
     "meg"
   ],
-  "datatypes": [
-    "anat",
-    "meg"
-  ]
+  "resource_type_specific": "Structural MRI Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".dat",
+    ".fif",
+    ".gz",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A magnetoencephalography (MEG) dataset of French-language listening, built around The Little Prince and including a distraction condition. It is organized according to the MEG-BIDS specification. The dataset is intended for studying neural responses to naturalistic speech and language processing under divided attention.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "naturalistic speech"
+    },
+    {
+      "term": "French language"
+    },
+    {
+      "term": "distraction"
+    },
+    {
+      "term": "language comprehension"
+    }
+  ],
+  "source_hash": "3360993f3fea45df9d91011f2a63003a26f2f5e996c72de6b19e1aa7de60e5f6"
 }

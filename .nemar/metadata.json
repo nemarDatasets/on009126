@@ -1,0 +1,32 @@
+{
+  "version": "2.0",
+  "dataset_id": "on009126",
+  "source": "openneuro",
+  "source_id": "ds009126",
+  "title": "LittlePrince_MEG_French_Distraction_2026",
+  "authors": {
+    "Julie Bonnaire": {},
+    "Corentin Bel": {},
+    "Jean-Remi King": {},
+    "Christophe Pallier": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds009126.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "anat",
+    "meg"
+  ],
+  "datatypes": [
+    "anat",
+    "meg"
+  ]
+}

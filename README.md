@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009126-blue)](https://doi.org/10.82901/nemar.on009126)
+
 LittlePrince_MEG_French_Distraction_Pallier2026
 ============
 

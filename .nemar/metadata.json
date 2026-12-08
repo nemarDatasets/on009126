@@ -5,6 +5,26 @@
   "description": "Magnetoencephalography (MEG) recordings from a French-language naturalistic listening study based on the audiobook of The Little Prince, including a distraction condition. The dataset is organized according to the MEG-BIDS standard and is intended for investigating neural responses to continuous speech and language comprehension.",
   "license": "CC0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
+  "modalities": [
+    "anat",
+    "meg"
+  ],
+  "sizes": [
+    "166.8 GB (600 files)"
+  ],
+  "formats": [
+    ".dat",
+    ".fif",
+    ".gz",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "ef8d35c454c3dd55ddf87eec64a9d424c3f40b1aec7ed240f2cc2f3d884404fa",
   "authors": {
     "Julie Bonnaire": {},
     "Corentin Bel": {},
@@ -54,25 +74,5 @@
       "identifier_type": "DOI",
       "relation_type": "References"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Structural MRI Dataset",
-  "modalities": [
-    "anat",
-    "meg"
-  ],
-  "sizes": [
-    "167 GB (600 files)"
-  ],
-  "formats": [
-    ".dat",
-    ".fif",
-    ".gz",
-    ".json",
-    ".jsonl",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "ef8d35c454c3dd55ddf87eec64a9d424c3f40b1aec7ed240f2cc2f3d884404fa"
+  ]
 }

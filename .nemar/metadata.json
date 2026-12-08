@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LittlePrince_MEG_French_Distraction_2026",
-  "description": "MEG recordings collected while French-speaking participants listened to the story of The Little Prince under a distraction condition. The dataset is organized according to the MEG-BIDS specification and is intended for studying the neural processing of naturalistic continuous speech.",
+  "description": "Magnetoencephalography (MEG) recordings from a French-language naturalistic listening study based on the audiobook of The Little Prince, including a distraction condition. The dataset is organized according to the MEG-BIDS standard and is intended for investigating neural responses to continuous speech and language comprehension.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,21 @@
       "term": "MEG"
     },
     {
-      "term": "magnetoencephalography"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
       "term": "naturalistic speech"
     },
     {
-      "term": "French language"
+      "term": "language comprehension"
+    },
+    {
+      "term": "French"
     },
     {
       "term": "distraction"
-    },
-    {
-      "term": "language comprehension"
     }
   ],
   "related_identifiers": [
